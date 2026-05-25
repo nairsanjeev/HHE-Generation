@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="100" fill="#E8F4F8"/>
+  
+  <!-- Hair - Black/Dark Brown Asian hair -->
+  <ellipse cx="100" cy="85" rx="55" ry="60" fill="#1a1a2e"/>
+  <ellipse cx="100" cy="70" rx="50" ry="45" fill="#1a1a2e"/>
+  <!-- Side hair -->
+  <ellipse cx="55" cy="100" rx="18" ry="35" fill="#1a1a2e"/>
+  <ellipse cx="145" cy="100" rx="18" ry="35" fill="#1a1a2e"/>
+  
+  <!-- Face -->
+  <ellipse cx="100" cy="95" rx="42" ry="48" fill="#F5DEB3"/>
+  
+  <!-- Ears -->
+  <ellipse cx="58" cy="95" rx="6" ry="10" fill="#F5DEB3"/>
+  <ellipse cx="142" cy="95" rx="6" ry="10" fill="#F5DEB3"/>
+  
+  <!-- Eyebrows -->
+  <path d="M 72 78 Q 82 74 92 78" stroke="#2d2d44" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M 108 78 Q 118 74 128 78" stroke="#2d2d44" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="82" cy="88" rx="10" ry="6" fill="#fff"/>
+  <ellipse cx="118" cy="88" rx="10" ry="6" fill="#fff"/>
+  <circle cx="82" cy="88" r="4" fill="#3d2314"/>
+  <circle cx="118" cy="88" r="4" fill="#3d2314"/>
+  <circle cx="83" cy="87" r="1.5" fill="#fff"/>
+  <circle cx="119" cy="87" r="1.5" fill="#fff"/>
+  
+  <!-- Eyelashes/Eyelids -->
+  <path d="M 72 88 Q 77 84 82 84 Q 87 84 92 88" stroke="#2d2d44" stroke-width="1" fill="none"/>
+  <path d="M 108 88 Q 113 84 118 84 Q 123 84 128 88" stroke="#2d2d44" stroke-width="1" fill="none"/>
+  
+  <!-- Nose -->
+  <path d="M 100 92 L 100 104 Q 96 108 100 108 Q 104 108 100 104" stroke="#D4A574" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Warm, professional smile -->
+  <path d="M 85 118 Q 100 130 115 118" stroke="#B87878" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Lips -->
+  <ellipse cx="100" cy="120" rx="12" ry="5" fill="#D4847C"/>
+  
+  <!-- White Lab Coat -->
+  <path d="M 45 155 Q 45 140 65 135 L 75 145 L 100 140 L 125 145 L 135 135 Q 155 140 155 155 L 155 200 L 45 200 Z" fill="#FFFFFF"/>
+  
+  <!-- Lab Coat Collar -->
+  <path d="M 65 135 L 80 155 L 100 145 L 120 155 L 135 135" stroke="#E8E8E8" stroke-width="2" fill="none"/>
+  
+  <!-- Lab Coat Lapels -->
+  <path d="M 75 145 L 85 175" stroke="#E0E0E0" stroke-width="2" fill="none"/>
+  <path d="M 125 145 L 115 175" stroke="#E0E0E0" stroke-width="2" fill="none"/>
+  
+  <!-- Scrubs/Shirt underneath (J&J Red accent) -->
+  <path d="M 80 155 L 100 145 L 120 155 L 115 175 L 100 165 L 85 175 Z" fill="#CC0000"/>
+  
+  <!-- Stethoscope -->
+  <path d="M 130 150 Q 145 165 140 185" stroke="#4A5568" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="140" cy="188" r="6" fill="#4A5568"/>
+  <circle cx="140" cy="188" r="3" fill="#718096"/>
+  
+  <!-- Name Badge -->
+  <rect x="58" y="165" width="25" height="18" rx="2" fill="#FFFFFF" stroke="#CC0000" stroke-width="1"/>
+  <rect x="60" y="167" width="21" height="4" fill="#CC0000"/>
+  <line x1="60" y1="175" x2="81" y2="175" stroke="#CBD5E0" stroke-width="1"/>
+  <line x1="60" y1="179" x2="75" y2="179" stroke="#CBD5E0" stroke-width="1"/>
+  
+  <!-- Glasses (professional look) -->
+  <rect x="68" y="82" rx="4" width="26" height="14" stroke="#4A5568" stroke-width="2" fill="none"/>
+  <rect x="106" y="82" rx="4" width="26" height="14" stroke="#4A5568" stroke-width="2" fill="none"/>
+  <line x1="94" y1="88" x2="106" y2="88" stroke="#4A5568" stroke-width="2"/>
+  <line x1="68" y1="88" x2="58" y2="86" stroke="#4A5568" stroke-width="2"/>
+  <line x1="132" y1="88" x2="142" y2="86" stroke="#4A5568" stroke-width="2"/>
+</svg>

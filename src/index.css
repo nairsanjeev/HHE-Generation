@@ -1,0 +1,453 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 0 100% 46%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 0 100% 46%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 0 100% 46%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 0 100% 46%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
+/* Animation utilities */
+.animate-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Formatted content in AI Chat */
+.formatted-content {
+  line-height: 1.6;
+}
+
+.formatted-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+}
+
+.formatted-content th {
+  border: 1px solid #d1d5db;
+  background-color: #f3f4f6;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.formatted-content td {
+  border: 1px solid #d1d5db;
+  padding: 0.5rem 0.75rem;
+}
+
+.formatted-content tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.formatted-content h1,
+.formatted-content h2,
+.formatted-content h3,
+.formatted-content h4 {
+  color: #111827;
+  margin-top: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.formatted-content h1 { font-size: 1.125rem; font-weight: 700; }
+.formatted-content h2 { font-size: 1rem; font-weight: 700; }
+.formatted-content h3 { font-size: 0.875rem; font-weight: 600; }
+.formatted-content h4 { font-size: 0.875rem; font-weight: 600; }
+
+.formatted-content ul,
+.formatted-content ol {
+  margin: 0.5rem 0;
+  padding-left: 1.5rem;
+}
+
+.formatted-content ul { list-style-type: disc; }
+.formatted-content ol { list-style-type: decimal; }
+
+.formatted-content li {
+  margin: 0.25rem 0;
+  color: #374151;
+}
+
+.formatted-content p {
+  margin: 0.5rem 0;
+  color: #374151;
+}
+
+.formatted-content strong {
+  font-weight: 600;
+  color: #111827;
+}
+
+.formatted-content em {
+  font-style: italic;
+}
+
+.formatted-content code {
+  background-color: #e5e7eb;
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  font-family: ui-monospace, monospace;
+  color: #7c3aed;
+}
+
+.formatted-content pre {
+  background-color: #f3f4f6;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+}
+
+.formatted-content blockquote {
+  border-left: 4px solid #c4b5fd;
+  padding-left: 1rem;
+  margin: 0.75rem 0;
+  font-style: italic;
+  color: #6b7280;
+}
+
+/* Status badges */
+.status-badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.status-draft {
+  @apply bg-amber-100 text-amber-800;
+}
+
+.status-review {
+  @apply bg-blue-100 text-blue-800;
+}
+
+.status-approved {
+  @apply bg-green-100 text-green-800;
+}
+
+.status-rejected {
+  @apply bg-red-100 text-red-800;
+}
+
+.status-pending {
+  @apply bg-purple-100 text-purple-800;
+}
+
+/* Priority badges */
+.priority-critical {
+  @apply bg-red-500 text-white;
+}
+
+.priority-high {
+  @apply bg-orange-500 text-white;
+}
+
+.priority-medium {
+  @apply bg-yellow-500 text-white;
+}
+
+.priority-low {
+  @apply bg-green-500 text-white;
+}
+
+/* Editor styles */
+.editor-section {
+  @apply bg-white rounded-lg border border-gray-200 p-6 mb-4 shadow-sm transition-all hover:shadow-md;
+}
+
+.editor-section.ai-generated {
+  @apply border-l-4 border-l-blue-500;
+}
+
+.editor-section.editing {
+  @apply ring-2 ring-primary ring-offset-2;
+}
+
+/* Copilot chat styles */
+.copilot-chat {
+  @apply bg-white rounded-lg shadow-xl border border-gray-200;
+}
+
+.copilot-message {
+  @apply p-4 rounded-lg mb-2;
+}
+
+.copilot-message.user {
+  @apply bg-primary text-white ml-8;
+}
+
+.copilot-message.assistant {
+  @apply bg-gray-100 text-gray-900 mr-8;
+}
+
+/* Comment thread styles */
+.comment-thread {
+  @apply bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded-r-lg;
+}
+
+.comment-resolved {
+  @apply opacity-60 bg-gray-50 border-gray-300;
+}
+
+/* Presence indicators */
+.presence-indicator {
+  @apply w-3 h-3 rounded-full absolute -top-1 -right-1 border-2 border-white;
+}
+
+.presence-online {
+  @apply bg-green-500;
+}
+
+.presence-away {
+  @apply bg-yellow-500;
+}
+
+.presence-offline {
+  @apply bg-gray-400;
+}
+
+/* Cursor styles for collaboration */
+.remote-cursor {
+  @apply absolute w-0.5 h-5 animate-pulse;
+}
+
+.remote-cursor-label {
+  @apply absolute -top-5 left-0 px-1 py-0.5 text-xs text-white rounded whitespace-nowrap;
+}
+
+/* Loading states */
+.skeleton {
+  @apply animate-pulse bg-gray-200 rounded;
+}
+
+/* Zava Brand styles */
+.zava-gradient {
+  background: linear-gradient(135deg, #EB1700 0%, #CC1400 100%);
+}
+
+.zava-button {
+  @apply bg-zava-red hover:bg-zava-darkred text-white font-medium py-2 px-4 rounded-lg transition-colors;
+}
+
+.zava-button-secondary {
+  @apply bg-white border border-zava-red text-zava-red hover:bg-red-50 font-medium py-2 px-4 rounded-lg transition-colors;
+}
+
+/* HHE Content Styling - controls spacing for AI-generated HTML */
+.hhe-content {
+  line-height: 1.6;
+}
+
+.hhe-content h3 {
+  @apply text-lg font-bold text-gray-900 mt-4 mb-2;
+}
+
+.hhe-content h3:first-child {
+  @apply mt-0;
+}
+
+.hhe-content h4 {
+  @apply text-base font-semibold text-gray-800 mt-3 mb-1.5;
+}
+
+.hhe-content p {
+  @apply mb-2 text-gray-700;
+}
+
+.hhe-content p:last-child {
+  @apply mb-0;
+}
+
+.hhe-content ul, .hhe-content ol {
+  @apply my-2 pl-5;
+}
+
+.hhe-content ul {
+  @apply list-disc;
+}
+
+.hhe-content ol {
+  @apply list-decimal;
+}
+
+.hhe-content li {
+  @apply mb-1;
+}
+
+.hhe-content strong, .hhe-content b {
+  @apply font-semibold text-gray-900;
+}
+
+.hhe-content em, .hhe-content i {
+  @apply italic;
+}
+
+.hhe-content table {
+  @apply w-full border-collapse my-3;
+}
+
+.hhe-content th {
+  @apply bg-gray-100 border border-gray-300 px-3 py-2 text-left font-semibold text-gray-800;
+}
+
+.hhe-content td {
+  @apply border border-gray-300 px-3 py-2 text-gray-700;
+}
+
+.hhe-content br {
+  @apply block;
+  content: "";
+  margin-top: 0.25rem;
+}
+
+/* Word Editor Styles */
+.word-preview, .word-editor {
+  font-family: 'Calibri', 'Arial', sans-serif;
+  line-height: 1.5;
+}
+
+.word-preview h1, .word-editor h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #EB1700;
+}
+
+.word-preview h2, .word-editor h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 24px;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #EB1700;
+  color: #EB1700;
+}
+
+.word-preview h3, .word-editor h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+.word-preview p, .word-editor p {
+  margin-bottom: 10px;
+}
+
+.word-preview ul, .word-editor ul,
+.word-preview ol, .word-editor ol {
+  margin-left: 24px;
+  margin-bottom: 12px;
+}
+
+.word-preview li, .word-editor li {
+  margin-bottom: 4px;
+}
+
+.word-preview table, .word-editor table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+
+.word-preview th, .word-editor th {
+  background-color: #f3f4f6;
+  border: 1px solid #d1d5db;
+  padding: 8px 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.word-preview td, .word-editor td {
+  border: 1px solid #d1d5db;
+  padding: 8px 12px;
+}
+
+.word-editor:focus {
+  outline: none;
+  box-shadow: inset 0 0 0 2px rgba(59, 130, 246, 0.5);
+}
